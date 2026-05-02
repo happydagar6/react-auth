@@ -1,0 +1,101 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #0b0b0b;
+  color: #ffffff;
+}
+
+/* Header Styling */
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 40px;
+  border-bottom: 1px solid #ffffff;
+}
+
+.header a {
+  color: #ffffff;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 14px;
+}
+
+/* Container and Typography */
+.page-container {
+  padding: 60px 40px;
+  max-width: 600px;
+}
+
+h1 {
+  font-size: 32px;
+  margin-bottom: 40px;
+  font-weight: 500;
+}
+
+/* Form Styles */
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+input {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #555;
+  color: #fff;
+  padding: 10px 0;
+  font-size: 16px;
+  outline: none;
+}
+
+input::placeholder {
+  color: #888;
+}
+
+/* Messages */
+.error-msg {
+  color: #ff4d4d;
+  font-size: 14px;
+  margin-top: -5px;
+}
+
+.success-msg {
+  color: #4ade80;
+  font-size: 14px;
+  margin-top: -5px;
+}
+
+/* Buttons */
+.btn-white {
+  background-color: #ffffff;
+  color: #000000;
+  border: none;
+  padding: 10px 30px;
+  font-size: 14px;
+  cursor: pointer;
+  align-self: flex-start;
+  margin-top: 10px;
+}
+
+/* Profile Specific */
+.profile-details {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.profile-details h2 {
+  font-size: 24px;
+  font-weight: normal;
+}
+
+.profile-details span {
+  font-weight: normal;
+}
